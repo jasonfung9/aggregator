@@ -5,255 +5,207 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - {name: 🇺🇸 美国洛杉矶 SHADOWSOCKS, server: 107.174.142.61, port: 8388, type: ss, cipher: aes-128-gcm, password: 79e44b7f-4fba-4645-b5cd-172a59f654af, udp: true}
-  - {name: 🇮🇳 FREEFQ-印度 10, server: 202.78.162.5, port: 443, type: vmess, uuid: 716eded6-2201-4dbd-9d63-1638c9e8e677, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /, headers: {Host: pendar.onthewifi.com}}, udp: true}
   - {name: 🇨🇳 FREEFQ-广东省江门市移动 11, server: service.ouluyun9803.com, port: 26667, type: ss, cipher: chacha20-ietf-poly1305, password: d6105bbd-be0d-45b2-82ad-31fd1071c1d2, udp: true}
+  - {name: 🇺🇸 FREEFQ-美国CLOUDFLARE节点 14, server: server32.beheshtbaneh.com, port: 8880, type: vmess, uuid: 044ba8ed-7285-472a-bc14-fb91dc6be4c9, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /, headers: {Host: server32.beheshtbaneh.com}}, udp: true}
+  - {name: 🇷🇺 俄罗斯 3, server: 195.133.76.254, port: 443, type: vless, uuid: bf14dc50-e9f2-49fd-8642-620446edeafb, tls: true, servername: v9-eim.pages.dev, network: ws, ws-opts: {path: /, headers: {Host: v9-eim.pages.dev}}, udp: true}
   - {name: 🇩🇪 DE-FREE, server: signal.frnhk.xyz, port: 443, type: anytls, password: d6091645-0804-4229-8fa7-5e1c65ecc47c, udp: true, sni: signal.frnhk.xyz, skip-cert-verify: false}
-  - {name: 🇭🇰 试用 2-香港 HY ×1x 限速100M-1A, server: snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com, port: 21538, type: hysteria2, password: 76d6153b-1def-4ead-9442-60007800e1b4, auth: 76d6153b-1def-4ead-9442-60007800e1b4, sni: snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com, skip-cert-verify: true, udp: true}
-  - {name: 🇸🇬 试用 8-新加坡 HY ×1x 限速100M-1B, server: snasdhj.fanajkshy44.fandjlsadhlkadhlkqwdsadasjhas.com, port: 21544, type: hysteria2, password: adbaab8a-f145-41de-90b1-5808a5c2638c, auth: adbaab8a-f145-41de-90b1-5808a5c2638c, sni: snasdhj.fanajkshy44.fandjlsadhlkadhlkqwdsadasjhas.com, skip-cert-verify: true, udp: true}
-  - {name: 🇬🇧 英国 伦敦南岸大学, server: 136.148.83.70, port: 443, type: vless, uuid: 00000000-0000-0001-0000-000000000000, tls: true, servername: aszbk-ru-78dc.my-fade.cloud, client-fingerprint: qq, network: tcp, udp: true}
-  - {name: 🇭🇰 试用 1-香港 HY ×1x 限速100M-1A, server: snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com, port: 21537, type: hysteria2, password: 76d6153b-1def-4ead-9442-60007800e1b4, auth: 76d6153b-1def-4ead-9442-60007800e1b4, sni: snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com, skip-cert-verify: true, udp: true}
-  - {name: 🇹🇼 TW-VIP-2, server: theme.lovehk.xyz, port: 443, type: anytls, password: d6091645-0804-4229-8fa7-5e1c65ecc47c, udp: true, sni: theme.lovehk.xyz, skip-cert-verify: false}
-  - {name: 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 4, server: www.darkroom.lol, port: 8080, type: vmess, uuid: 22826b44-5c1a-4b4b-dbaa-83a2e8bd95f0, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /, headers: {Host: www.darkroom.lol}}, udp: true}
-  - {name: 🇸🇬 试用 6-新加坡 HY ×1x 限速100M-1A, server: snasdhj.fanajkshy42.fandjlsadhlkadhlkqwdsadasjhas.com, port: 21542, type: hysteria2, password: 76d6153b-1def-4ead-9442-60007800e1b4, auth: 76d6153b-1def-4ead-9442-60007800e1b4, sni: snasdhj.fanajkshy42.fandjlsadhlkadhlkqwdsadasjhas.com, skip-cert-verify: true, udp: true}
-  - {name: 🇮🇷 伊朗, server: 31.58.212.76, port: 8443, type: vless, uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM, short-id: "8c5d1aac44870976" }, servername: frames.larchstatic.com, client-fingerprint: chrome, network: tcp, udp: true}
-  - {name: 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 6, server: server31.beheshtbaneh.com, port: 8880, type: vmess, uuid: 4154143c-bbba-47a4-9f79-c2ed087cbcc9, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /, headers: {Host: server31.beheshtbaneh.com}}, udp: true}
-  - {name: 🇪🇪 爱沙尼亚, server: 196.196.148.76, port: 443, type: vless, uuid: 4201786b-d99b-4147-a5f0-20d47acddb81, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA, short-id: "8d0d0679f42ffd98" }, servername: 8a2e72t.nl20.h1clayd.shop, client-fingerprint: firefox, network: tcp, udp: true}
-  - {name: 🇯🇵 JP-VIP, server: media.gosthk.site, port: 57180, type: anytls, password: d6091645-0804-4229-8fa7-5e1c65ecc47c, udp: true, sni: media.gosthk.site, skip-cert-verify: false}
-  - {name: EUR-FREE, server: edge.frnhk.xyz, port: 443, type: anytls, password: d6091645-0804-4229-8fa7-5e1c65ecc47c, udp: true, sni: edge.frnhk.xyz, skip-cert-verify: false}
-  - {name: 🇺🇸 试用 3-美国 HY ×1x 限速100M-1A, server: snasdhj.fanajkshy39.fandjlsadhlkadhlkqwdsadasjhas.com, port: 21539, type: hysteria2, password: 76d6153b-1def-4ead-9442-60007800e1b4, auth: 76d6153b-1def-4ead-9442-60007800e1b4, sni: snasdhj.fanajkshy39.fandjlsadhlkadhlkqwdsadasjhas.com, skip-cert-verify: true, udp: true}
-  - {name: 🇺🇸 美国 XEROX 2, server: 13.141.36.63, port: 443, type: vless, uuid: 4201786b-d99b-4147-a5f0-20d47acddb81, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw, short-id: "6976d670818644cc" }, servername: 4935e4t.de25.h1clayd.click, client-fingerprint: firefox, network: tcp, udp: true}
   - {name: 🇺🇸 USA-VIP-8, server: im.lovehk.xyz, port: 443, type: anytls, password: d6091645-0804-4229-8fa7-5e1c65ecc47c, udp: true, sni: im.lovehk.xyz, skip-cert-verify: false}
+  - {name: 🇺🇸 美国 LASALLE大学, server: 139.84.242.103, port: 443, type: vless, uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d, tls: true, servername: vlso5.1d.mom, network: ws, ws-opts: {path: /, headers: {Host: vlso5.1d.mom}}, udp: true}
+  - {name: 🇯🇵 JP-VIP, server: media.gosthk.site, port: 57180, type: anytls, password: d6091645-0804-4229-8fa7-5e1c65ecc47c, udp: true, sni: media.gosthk.site, skip-cert-verify: false}
+  - {name: 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 4, server: www.darkroom.lol, port: 8080, type: vmess, uuid: 22826b44-5c1a-4b4b-dbaa-83a2e8bd95f0, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /, headers: {Host: www.darkroom.lol}}, udp: true}
+  - {name: 🇺🇸 美国 华盛顿COGENT通信公司, server: 38.47.96.220, port: 11424, type: vless, uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c, tls: true, servername: notls.lukongtou.eu.org, network: ws, ws-opts: {path: Telegram-WangCai2🇨🇳, headers: {Host: notls.lukongtou.eu.org}}, udp: true}
+  - {name: 🇸🇬 SG-FREE, server: room.frnhk.xyz, port: 443, type: anytls, password: d6091645-0804-4229-8fa7-5e1c65ecc47c, udp: true, sni: room.frnhk.xyz, skip-cert-verify: false}
   - {name: 🇺🇸 FREEFQ-美国FASTLY全球ANYCAST节点 13, server: gov.uk, port: 443, type: vmess, uuid: 77848824-93b7-4b89-ffd0-e91afff406ce, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /77848824, headers: {Host: zheshiscp.com}}, udp: true}
-  - {name: 联系 V DYVORN Q 2305514358, server: 127.0.0.1, port: 1, type: ss, cipher: aes-128-gcm, password: service-announcement-information-only, udp: true}
-  - {name: 🇵🇱 FREEFQ-波兰 5, server: 193.243.147.128, port: 40368, type: ss, cipher: aes-256-gcm, password: 7BcLdsO1WweoGD0X, udp: true}
+  - {name: 🇳🇿 新西兰, server: 202.50.253.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 🇨🇳 FREEFQ-广东省江门市移动 8, server: service.ouluyun9803.com, port: 20003, type: ss, cipher: chacha20-ietf-poly1305, password: d6105bbd-be0d-45b2-82ad-31fd1071c1d2, udp: true}
+  - {name: 🇺🇸 美国洛杉矶 SHADOWSOCKS, server: 107.174.142.61, port: 8388, type: ss, cipher: aes-128-gcm, password: 79e44b7f-4fba-4645-b5cd-172a59f654af, udp: true}
+  - {name: 🇮🇳 FREEFQ-印度 2, server: 202.78.162.5, port: 443, type: vmess, uuid: 2ff97c6d-8557-42a4-b43f-19c77c5959ea, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /, headers: {Host: irsoft.sytes.net}}, udp: true}
+  - {name: 🇮🇳 FREEFQ-印度 3, server: 202.78.162.5, port: 443, type: vmess, uuid: 118287d2-e968-42e1-80d0-12fa2f5d38d6, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /, headers: {Host: sahand.serveminecraft.net}}, udp: true}
+  - {name: 🇯🇵 日本, server: 43.255.156.18, port: 8443, type: vless, uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f, tls: true, servername: senflarelink-node-8f0f7s.pages.dev, client-fingerprint: chrome, network: ws, ws-opts: {path: /flow=, headers: {Host: senflarelink-node-8f0f7s.pages.dev}}, udp: true}
+  - {name: 🇭🇰 HK-VIP, server: sfu.gosthk.site, port: 57180, type: anytls, password: d6091645-0804-4229-8fa7-5e1c65ecc47c, udp: true, sni: sfu.gosthk.site, skip-cert-verify: false}
+  - {name: 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 9, server: 104.21.82.183, port: 8880, type: vmess, uuid: 5a7021e0-26b4-45d6-b175-fe551601ca97, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /, headers: {Host: server26.beheshtbaneh.com}}, udp: true}
+  - {name: 🇺🇸 美国 华盛顿COGENT通信公司 2, server: 38.47.116.125, port: 443, type: vless, uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26, tls: true, servername: xzf.wzs.cs.do, network: ws, ws-opts: {path: /, headers: {Host: xzf.wzs.cs.do}}, udp: true}
+  - {name: 🇸🇪 瑞典-斯德哥尔摩, server: 018.weipien.icu, port: 443, type: vless, uuid: e4891555-9c09-49dc-80c2-61194518c77d, tls: true, servername: 018.weipien.icu, client-fingerprint: chrome, network: xhttp, xhttp-opts: {path: /xhttp-p04-e9d0b6ab, host: 018.weipien.icu, mode: packet-up}, udp: true}
+  - {name: 🇯🇵 JP-FREE, server: im.frnhk.xyz, port: 443, type: anytls, password: d6091645-0804-4229-8fa7-5e1c65ecc47c, udp: true, sni: im.frnhk.xyz, skip-cert-verify: false}
+  - {name: 🇨🇳 FREEFQ-广东省移动 7, server: data-us-v1.shwjfkw.cn, port: 20401, type: vmess, uuid: b1478e24-4916-3abe-8f17-15931012ecbe, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /debian, headers: {Host: data-us-v1.shwjfkw.cn}}, udp: true}
+  - {name: 🇷🇺 俄罗斯, server: 178.248.236.229, port: 443, type: vless, uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0, short-id: "d05a120d3506d2cc" }, servername: 144.hexdey.com, client-fingerprint: edge, network: tcp, udp: true}
+  - {name: 🇺🇸 美国洛杉矶 TROJAN TLS, server: 107.174.142.61, port: 9443, type: trojan, password: 79e44b7f-4fba-4645-b5cd-172a59f654af, sni: tianmenlongvpn.duckdns.org, skip-cert-verify: false, udp: true}
+  - {name: 🇺🇸 USA-VIP-2, server: signal.lovehk.xyz, port: 443, type: anytls, password: d6091645-0804-4229-8fa7-5e1c65ecc47c, udp: true, sni: signal.lovehk.xyz, skip-cert-verify: false}
+  - {name: 🇹🇼 TW-VIP-2, server: theme.lovehk.xyz, port: 443, type: anytls, password: d6091645-0804-4229-8fa7-5e1c65ecc47c, udp: true, sni: theme.lovehk.xyz, skip-cert-verify: false}
+  - {name: 🇳🇱 荷兰-阿姆斯特丹, server: 003.weipien.icu, port: 443, type: vless, uuid: a5fa1607-f219-4ead-9be0-55adefc78bbb, tls: true, servername: 003.weipien.icu, client-fingerprint: chrome, network: xhttp, xhttp-opts: {path: /xhttp-p04-5ce83e1f, host: 003.weipien.icu, mode: packet-up}, udp: true}
+  - {name: 🇳🇿 新西兰 2, server: 202.50.253.81, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: EUR-FREE, server: edge.frnhk.xyz, port: 443, type: anytls, password: d6091645-0804-4229-8fa7-5e1c65ecc47c, udp: true, sni: edge.frnhk.xyz, skip-cert-verify: false}
+  - {name: 🇮🇳 FREEFQ-印度 10, server: 202.78.162.5, port: 443, type: vmess, uuid: 716eded6-2201-4dbd-9d63-1638c9e8e677, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /, headers: {Host: pendar.onthewifi.com}}, udp: true}
+  - {name: 🇲🇾 MYS, server: api.frnhk.xyz, port: 443, type: anytls, password: d6091645-0804-4229-8fa7-5e1c65ecc47c, udp: true, sni: api.frnhk.xyz, skip-cert-verify: false}
   - {name: 🇮🇱 以色列-特拉维夫, server: 025.weipien.icu, port: 443, type: vless, uuid: 8b37b619-6451-4286-806b-28740f97a57b, tls: true, servername: 025.weipien.icu, client-fingerprint: chrome, network: xhttp, xhttp-opts: {path: /xhttp-p04-348e44ce, host: 025.weipien.icu, mode: packet-up}, udp: true}
+  - {name: 🇺🇸 美国洛杉矶 ANYTLS, server: 107.174.142.61, port: 11443, type: anytls, password: 79e44b7f-4fba-4645-b5cd-172a59f654af, udp: true, sni: tianmenlongvpn.duckdns.org, skip-cert-verify: false}
+  - {name: 🇮🇷 伊朗, server: 217.60.57.76, port: 8443, type: vless, uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM, short-id: "c41e35299956dfb4" }, servername: glyphs.larchstatic.com, client-fingerprint: chrome, network: tcp, udp: true}
+  - {name: 🇭🇰 HK-VIP-2, server: turn.gosthk.site, port: 57180, type: anytls, password: d6091645-0804-4229-8fa7-5e1c65ecc47c, udp: true, sni: turn.gosthk.site, skip-cert-verify: false}
+  - {name: 联系 V DYVORN Q 2305514358, server: 127.0.0.1, port: 1, type: ss, cipher: aes-128-gcm, password: service-announcement-information-only, udp: true}
+  - {name: 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 6, server: server31.beheshtbaneh.com, port: 8880, type: vmess, uuid: 4154143c-bbba-47a4-9f79-c2ed087cbcc9, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /, headers: {Host: server31.beheshtbaneh.com}}, udp: true}
   - {name: 🇿🇦 南非-IP原生, server: 016.weipien.icu, port: 443, type: vless, uuid: 5a318cc1-9a9d-4207-a769-a5d4c3bf27aa, tls: true, servername: 016.weipien.icu, client-fingerprint: chrome, network: xhttp, xhttp-opts: {path: /xhttp-p04-2538d909, host: 016.weipien.icu, mode: packet-up}, udp: true}
   - {name: 🇹🇼 TW-VIP-3, server: photo.lovehk.xyz, port: 443, type: anytls, password: d6091645-0804-4229-8fa7-5e1c65ecc47c, udp: true, sni: photo.lovehk.xyz, skip-cert-verify: false}
-  - {name: 🇸🇬 SG-FREE, server: room.frnhk.xyz, port: 443, type: anytls, password: d6091645-0804-4229-8fa7-5e1c65ecc47c, udp: true, sni: room.frnhk.xyz, skip-cert-verify: false}
+  - {name: 🇵🇱 FREEFQ-波兰 5, server: 193.243.147.128, port: 40368, type: ss, cipher: aes-256-gcm, password: 7BcLdsO1WweoGD0X, udp: true}
   - {name: 🇸🇬 新加坡-西区, server: 012.weipien.icu, port: 443, type: vless, uuid: 74de639c-fae2-48a1-a1f8-3292d00baeba, tls: true, servername: 012.weipien.icu, client-fingerprint: chrome, network: xhttp, xhttp-opts: {path: /xhttp-p04-3cb077e9, host: 012.weipien.icu, mode: packet-up}, udp: true}
-  - {name: 🇭🇰 HK-VIP, server: sfu.gosthk.site, port: 57180, type: anytls, password: d6091645-0804-4229-8fa7-5e1c65ecc47c, udp: true, sni: sfu.gosthk.site, skip-cert-verify: false}
-  - {name: 🇯🇵 JP-FREE, server: im.frnhk.xyz, port: 443, type: anytls, password: d6091645-0804-4229-8fa7-5e1c65ecc47c, udp: true, sni: im.frnhk.xyz, skip-cert-verify: false}
-  - {name: 🇺🇸 FREEFQ-美国CLOUDFLARE节点 14, server: server32.beheshtbaneh.com, port: 8880, type: vmess, uuid: 044ba8ed-7285-472a-bc14-fb91dc6be4c9, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /, headers: {Host: server32.beheshtbaneh.com}}, udp: true}
-  - {name: 🇮🇳 FREEFQ-印度 2, server: 202.78.162.5, port: 443, type: vmess, uuid: 2ff97c6d-8557-42a4-b43f-19c77c5959ea, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /, headers: {Host: irsoft.sytes.net}}, udp: true}
-  - {name: 🇺🇸 试用 3-美国 HY ×1x 限速100M-1B, server: snasdhj.fanajkshy39.fandjlsadhlkadhlkqwdsadasjhas.com, port: 21539, type: hysteria2, password: adbaab8a-f145-41de-90b1-5808a5c2638c, auth: adbaab8a-f145-41de-90b1-5808a5c2638c, sni: snasdhj.fanajkshy39.fandjlsadhlkadhlkqwdsadasjhas.com, skip-cert-verify: true, udp: true}
-  - {name: 🇸🇬 试用 7-新加坡 HY ×1x 限速100M-1A, server: snasdhj.fanajkshy43.fandjlsadhlkadhlkqwdsadasjhas.com, port: 21543, type: hysteria2, password: 76d6153b-1def-4ead-9442-60007800e1b4, auth: 76d6153b-1def-4ead-9442-60007800e1b4, sni: snasdhj.fanajkshy43.fandjlsadhlkadhlkqwdsadasjhas.com, skip-cert-verify: true, udp: true}
-  - {name: 🇸🇬 试用 8-新加坡 HY ×1x 限速100M-1A, server: snasdhj.fanajkshy44.fandjlsadhlkadhlkqwdsadasjhas.com, port: 21544, type: hysteria2, password: 76d6153b-1def-4ead-9442-60007800e1b4, auth: 76d6153b-1def-4ead-9442-60007800e1b4, sni: snasdhj.fanajkshy44.fandjlsadhlkadhlkqwdsadasjhas.com, skip-cert-verify: true, udp: true}
-  - {name: 🇮🇳 FREEFQ-印度 3, server: 202.78.162.5, port: 443, type: vmess, uuid: 118287d2-e968-42e1-80d0-12fa2f5d38d6, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /, headers: {Host: sahand.serveminecraft.net}}, udp: true}
-  - {name: 🇨🇳 FREEFQ-广东省江门市移动 8, server: service.ouluyun9803.com, port: 20003, type: ss, cipher: chacha20-ietf-poly1305, password: d6105bbd-be0d-45b2-82ad-31fd1071c1d2, udp: true}
-  - {name: 🇬🇧 英国 伦敦南岸大学 2, server: 136.148.83.71, port: 443, type: vless, uuid: 00000000-0000-0001-0000-000000000000, tls: true, servername: wccfu-ru-79dc.my-fade.cloud, network: tcp, udp: true}
-  - {name: 🇨🇳 FREEFQ-广东省江门市移动 12, server: service.ouluyun9803.com, port: 20005, type: ss, cipher: chacha20-ietf-poly1305, password: d6105bbd-be0d-45b2-82ad-31fd1071c1d2, udp: true}
-  - {name: 🇳🇿 新西兰 2, server: 202.50.253.63, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 9, server: 104.21.82.183, port: 8880, type: vmess, uuid: 5a7021e0-26b4-45d6-b175-fe551601ca97, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /, headers: {Host: server26.beheshtbaneh.com}}, udp: true}
-  - {name: 🇺🇸 美国洛杉矶 ANYTLS, server: 107.174.142.61, port: 11443, type: anytls, password: 79e44b7f-4fba-4645-b5cd-172a59f654af, udp: true, sni: tianmenlongvpn.duckdns.org, skip-cert-verify: false}
-  - {name: 🇲🇾 MYS, server: api.frnhk.xyz, port: 443, type: anytls, password: d6091645-0804-4229-8fa7-5e1c65ecc47c, udp: true, sni: api.frnhk.xyz, skip-cert-verify: false}
-  - {name: 🇺🇸 美国洛杉矶 TROJAN TLS, server: 107.174.142.61, port: 9443, type: trojan, password: 79e44b7f-4fba-4645-b5cd-172a59f654af, sni: tianmenlongvpn.duckdns.org, skip-cert-verify: false, udp: true}
-  - {name: 🇨🇳 FREEFQ-广东省移动 7, server: data-us-v1.shwjfkw.cn, port: 20401, type: vmess, uuid: b1478e24-4916-3abe-8f17-15931012ecbe, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /debian, headers: {Host: data-us-v1.shwjfkw.cn}}, udp: true}
-  - {name: 🇸🇬 试用 6-新加坡 HY ×1x 限速100M-1B, server: snasdhj.fanajkshy42.fandjlsadhlkadhlkqwdsadasjhas.com, port: 21542, type: hysteria2, password: adbaab8a-f145-41de-90b1-5808a5c2638c, auth: adbaab8a-f145-41de-90b1-5808a5c2638c, sni: snasdhj.fanajkshy42.fandjlsadhlkadhlkqwdsadasjhas.com, skip-cert-verify: true, udp: true}
-  - {name: 🇳🇱 荷兰-阿姆斯特丹, server: 003.weipien.icu, port: 443, type: vless, uuid: a5fa1607-f219-4ead-9be0-55adefc78bbb, tls: true, servername: 003.weipien.icu, client-fingerprint: chrome, network: xhttp, xhttp-opts: {path: /xhttp-p04-5ce83e1f, host: 003.weipien.icu, mode: packet-up}, udp: true}
-  - {name: 🇺🇸 美国 XEROX, server: 6bf329t.nl18.h1clayd.click, port: 443, type: vless, uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM, short-id: "92aee92130b46fe2" }, servername: 6bf329t.nl18.h1clayd.click, client-fingerprint: firefox, network: tcp, udp: true}
-  - {name: 🇭🇰 试用 2-香港 HY ×1x 限速100M-1B, server: snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com, port: 21538, type: hysteria2, password: adbaab8a-f145-41de-90b1-5808a5c2638c, auth: adbaab8a-f145-41de-90b1-5808a5c2638c, sni: snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com, skip-cert-verify: true, udp: true}
-  - {name: 🇸🇪 瑞典-斯德哥尔摩, server: 018.weipien.icu, port: 443, type: vless, uuid: e4891555-9c09-49dc-80c2-61194518c77d, tls: true, servername: 018.weipien.icu, client-fingerprint: chrome, network: xhttp, xhttp-opts: {path: /xhttp-p04-e9d0b6ab, host: 018.weipien.icu, mode: packet-up}, udp: true}
-  - {name: 🇸🇬 试用 7-新加坡 HY ×1x 限速100M-1B, server: snasdhj.fanajkshy43.fandjlsadhlkadhlkqwdsadasjhas.com, port: 21543, type: hysteria2, password: adbaab8a-f145-41de-90b1-5808a5c2638c, auth: adbaab8a-f145-41de-90b1-5808a5c2638c, sni: snasdhj.fanajkshy43.fandjlsadhlkadhlkqwdsadasjhas.com, skip-cert-verify: true, udp: true}
-  - {name: 🇳🇿 新西兰, server: 202.50.253.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇺🇸 USA-VIP-2, server: signal.lovehk.xyz, port: 443, type: anytls, password: d6091645-0804-4229-8fa7-5e1c65ecc47c, udp: true, sni: signal.lovehk.xyz, skip-cert-verify: false}
-  - {name: 🇭🇰 试用 1-香港 HY ×1x 限速100M-1B, server: snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com, port: 21537, type: hysteria2, password: adbaab8a-f145-41de-90b1-5808a5c2638c, auth: adbaab8a-f145-41de-90b1-5808a5c2638c, sni: snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com, skip-cert-verify: true, udp: true}
-  - {name: 🇺🇸 试用 4-美国 HY ×1x 限速100M-1B, server: snasdhj.fanajkshy40.fandjlsadhlkadhlkqwdsadasjhas.com, port: 21540, type: hysteria2, password: adbaab8a-f145-41de-90b1-5808a5c2638c, auth: adbaab8a-f145-41de-90b1-5808a5c2638c, sni: snasdhj.fanajkshy40.fandjlsadhlkadhlkqwdsadasjhas.com, skip-cert-verify: true, udp: true}
-  - {name: 🇺🇸 试用 4-美国 HY ×1x 限速100M-1A, server: snasdhj.fanajkshy40.fandjlsadhlkadhlkqwdsadasjhas.com, port: 21540, type: hysteria2, password: 76d6153b-1def-4ead-9442-60007800e1b4, auth: 76d6153b-1def-4ead-9442-60007800e1b4, sni: snasdhj.fanajkshy40.fandjlsadhlkadhlkqwdsadasjhas.com, skip-cert-verify: true, udp: true}
-  - {name: 🇳🇿 新西兰 3, server: 202.50.253.90, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
   - {name: 🇷🇺 FREEFQ-俄罗斯 1, server: 185.242.86.156, port: 54170, type: ss, cipher: chacha20-ietf-poly1305, password: 36ZCHeabUSfKjfQEvJ4HDV, udp: true}
-  - {name: 🇭🇰 HK-VIP-2, server: turn.gosthk.site, port: 57180, type: anytls, password: d6091645-0804-4229-8fa7-5e1c65ecc47c, udp: true, sni: turn.gosthk.site, skip-cert-verify: false}
+  - {name: 🇪🇪 爱沙尼亚, server: 196.196.148.85, port: 443, type: vless, uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839, tls: true, reality-opts: {public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs, short-id: "361d0dd59c70516f" }, servername: 5d0319t.nl7.h1clayd.click, client-fingerprint: firefox, network: tcp, udp: true}
+  - {name: 🇺🇦 乌克兰, server: 213.111.177.107, port: 443, type: vless, uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d, tls: true, servername: vlso5.1d.mom, network: ws, ws-opts: {path: /, headers: {Host: vlso5.1d.mom}}, udp: true}
+  - {name: 🇨🇳 FREEFQ-广东省江门市移动 12, server: service.ouluyun9803.com, port: 20005, type: ss, cipher: chacha20-ietf-poly1305, password: d6105bbd-be0d-45b2-82ad-31fd1071c1d2, udp: true}
 proxy-groups:
   - name: 🔰 节点选择
     type: select
     proxies:
       - ♻️ 自动选择
       - 🎯 全球直连
-      - 🇺🇸 美国洛杉矶 SHADOWSOCKS
-      - 🇮🇳 FREEFQ-印度 10
       - 🇨🇳 FREEFQ-广东省江门市移动 11
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE节点 14
+      - 🇷🇺 俄罗斯 3
       - 🇩🇪 DE-FREE
-      - 🇭🇰 试用 2-香港 HY ×1x 限速100M-1A
-      - 🇸🇬 试用 8-新加坡 HY ×1x 限速100M-1B
-      - 🇬🇧 英国 伦敦南岸大学
-      - 🇭🇰 试用 1-香港 HY ×1x 限速100M-1A
-      - 🇹🇼 TW-VIP-2
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 4
-      - 🇸🇬 试用 6-新加坡 HY ×1x 限速100M-1A
-      - 🇮🇷 伊朗
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 6
-      - 🇪🇪 爱沙尼亚
-      - 🇯🇵 JP-VIP
-      - EUR-FREE
-      - 🇺🇸 试用 3-美国 HY ×1x 限速100M-1A
-      - 🇺🇸 美国 XEROX 2
       - 🇺🇸 USA-VIP-8
+      - 🇺🇸 美国 LASALLE大学
+      - 🇯🇵 JP-VIP
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 4
+      - 🇺🇸 美国 华盛顿COGENT通信公司
+      - 🇸🇬 SG-FREE
       - 🇺🇸 FREEFQ-美国FASTLY全球ANYCAST节点 13
-      - 联系 V DYVORN Q 2305514358
-      - 🇵🇱 FREEFQ-波兰 5
+      - 🇳🇿 新西兰
+      - 🇨🇳 FREEFQ-广东省江门市移动 8
+      - 🇺🇸 美国洛杉矶 SHADOWSOCKS
+      - 🇮🇳 FREEFQ-印度 2
+      - 🇮🇳 FREEFQ-印度 3
+      - 🇯🇵 日本
+      - 🇭🇰 HK-VIP
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 9
+      - 🇺🇸 美国 华盛顿COGENT通信公司 2
+      - 🇸🇪 瑞典-斯德哥尔摩
+      - 🇯🇵 JP-FREE
+      - 🇨🇳 FREEFQ-广东省移动 7
+      - 🇷🇺 俄罗斯
+      - 🇺🇸 美国洛杉矶 TROJAN TLS
+      - 🇺🇸 USA-VIP-2
+      - 🇹🇼 TW-VIP-2
+      - 🇳🇱 荷兰-阿姆斯特丹
+      - 🇳🇿 新西兰 2
+      - EUR-FREE
+      - 🇮🇳 FREEFQ-印度 10
+      - 🇲🇾 MYS
       - 🇮🇱 以色列-特拉维夫
+      - 🇺🇸 美国洛杉矶 ANYTLS
+      - 🇮🇷 伊朗
+      - 🇭🇰 HK-VIP-2
+      - 联系 V DYVORN Q 2305514358
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 6
       - 🇿🇦 南非-IP原生
       - 🇹🇼 TW-VIP-3
-      - 🇸🇬 SG-FREE
+      - 🇵🇱 FREEFQ-波兰 5
       - 🇸🇬 新加坡-西区
-      - 🇭🇰 HK-VIP
-      - 🇯🇵 JP-FREE
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE节点 14
-      - 🇮🇳 FREEFQ-印度 2
-      - 🇺🇸 试用 3-美国 HY ×1x 限速100M-1B
-      - 🇸🇬 试用 7-新加坡 HY ×1x 限速100M-1A
-      - 🇸🇬 试用 8-新加坡 HY ×1x 限速100M-1A
-      - 🇮🇳 FREEFQ-印度 3
-      - 🇨🇳 FREEFQ-广东省江门市移动 8
-      - 🇬🇧 英国 伦敦南岸大学 2
-      - 🇨🇳 FREEFQ-广东省江门市移动 12
-      - 🇳🇿 新西兰 2
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 9
-      - 🇺🇸 美国洛杉矶 ANYTLS
-      - 🇲🇾 MYS
-      - 🇺🇸 美国洛杉矶 TROJAN TLS
-      - 🇨🇳 FREEFQ-广东省移动 7
-      - 🇸🇬 试用 6-新加坡 HY ×1x 限速100M-1B
-      - 🇳🇱 荷兰-阿姆斯特丹
-      - 🇺🇸 美国 XEROX
-      - 🇭🇰 试用 2-香港 HY ×1x 限速100M-1B
-      - 🇸🇪 瑞典-斯德哥尔摩
-      - 🇸🇬 试用 7-新加坡 HY ×1x 限速100M-1B
-      - 🇳🇿 新西兰
-      - 🇺🇸 USA-VIP-2
-      - 🇭🇰 试用 1-香港 HY ×1x 限速100M-1B
-      - 🇺🇸 试用 4-美国 HY ×1x 限速100M-1B
-      - 🇺🇸 试用 4-美国 HY ×1x 限速100M-1A
-      - 🇳🇿 新西兰 3
       - 🇷🇺 FREEFQ-俄罗斯 1
-      - 🇭🇰 HK-VIP-2
+      - 🇪🇪 爱沙尼亚
+      - 🇺🇦 乌克兰
+      - 🇨🇳 FREEFQ-广东省江门市移动 12
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - 🇺🇸 美国洛杉矶 SHADOWSOCKS
-      - 🇮🇳 FREEFQ-印度 10
       - 🇨🇳 FREEFQ-广东省江门市移动 11
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE节点 14
+      - 🇷🇺 俄罗斯 3
       - 🇩🇪 DE-FREE
-      - 🇭🇰 试用 2-香港 HY ×1x 限速100M-1A
-      - 🇸🇬 试用 8-新加坡 HY ×1x 限速100M-1B
-      - 🇬🇧 英国 伦敦南岸大学
-      - 🇭🇰 试用 1-香港 HY ×1x 限速100M-1A
-      - 🇹🇼 TW-VIP-2
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 4
-      - 🇸🇬 试用 6-新加坡 HY ×1x 限速100M-1A
-      - 🇮🇷 伊朗
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 6
-      - 🇪🇪 爱沙尼亚
-      - 🇯🇵 JP-VIP
-      - EUR-FREE
-      - 🇺🇸 试用 3-美国 HY ×1x 限速100M-1A
-      - 🇺🇸 美国 XEROX 2
       - 🇺🇸 USA-VIP-8
+      - 🇺🇸 美国 LASALLE大学
+      - 🇯🇵 JP-VIP
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 4
+      - 🇺🇸 美国 华盛顿COGENT通信公司
+      - 🇸🇬 SG-FREE
       - 🇺🇸 FREEFQ-美国FASTLY全球ANYCAST节点 13
-      - 联系 V DYVORN Q 2305514358
-      - 🇵🇱 FREEFQ-波兰 5
+      - 🇳🇿 新西兰
+      - 🇨🇳 FREEFQ-广东省江门市移动 8
+      - 🇺🇸 美国洛杉矶 SHADOWSOCKS
+      - 🇮🇳 FREEFQ-印度 2
+      - 🇮🇳 FREEFQ-印度 3
+      - 🇯🇵 日本
+      - 🇭🇰 HK-VIP
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 9
+      - 🇺🇸 美国 华盛顿COGENT通信公司 2
+      - 🇸🇪 瑞典-斯德哥尔摩
+      - 🇯🇵 JP-FREE
+      - 🇨🇳 FREEFQ-广东省移动 7
+      - 🇷🇺 俄罗斯
+      - 🇺🇸 美国洛杉矶 TROJAN TLS
+      - 🇺🇸 USA-VIP-2
+      - 🇹🇼 TW-VIP-2
+      - 🇳🇱 荷兰-阿姆斯特丹
+      - 🇳🇿 新西兰 2
+      - EUR-FREE
+      - 🇮🇳 FREEFQ-印度 10
+      - 🇲🇾 MYS
       - 🇮🇱 以色列-特拉维夫
+      - 🇺🇸 美国洛杉矶 ANYTLS
+      - 🇮🇷 伊朗
+      - 🇭🇰 HK-VIP-2
+      - 联系 V DYVORN Q 2305514358
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 6
       - 🇿🇦 南非-IP原生
       - 🇹🇼 TW-VIP-3
-      - 🇸🇬 SG-FREE
+      - 🇵🇱 FREEFQ-波兰 5
       - 🇸🇬 新加坡-西区
-      - 🇭🇰 HK-VIP
-      - 🇯🇵 JP-FREE
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE节点 14
-      - 🇮🇳 FREEFQ-印度 2
-      - 🇺🇸 试用 3-美国 HY ×1x 限速100M-1B
-      - 🇸🇬 试用 7-新加坡 HY ×1x 限速100M-1A
-      - 🇸🇬 试用 8-新加坡 HY ×1x 限速100M-1A
-      - 🇮🇳 FREEFQ-印度 3
-      - 🇨🇳 FREEFQ-广东省江门市移动 8
-      - 🇬🇧 英国 伦敦南岸大学 2
-      - 🇨🇳 FREEFQ-广东省江门市移动 12
-      - 🇳🇿 新西兰 2
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 9
-      - 🇺🇸 美国洛杉矶 ANYTLS
-      - 🇲🇾 MYS
-      - 🇺🇸 美国洛杉矶 TROJAN TLS
-      - 🇨🇳 FREEFQ-广东省移动 7
-      - 🇸🇬 试用 6-新加坡 HY ×1x 限速100M-1B
-      - 🇳🇱 荷兰-阿姆斯特丹
-      - 🇺🇸 美国 XEROX
-      - 🇭🇰 试用 2-香港 HY ×1x 限速100M-1B
-      - 🇸🇪 瑞典-斯德哥尔摩
-      - 🇸🇬 试用 7-新加坡 HY ×1x 限速100M-1B
-      - 🇳🇿 新西兰
-      - 🇺🇸 USA-VIP-2
-      - 🇭🇰 试用 1-香港 HY ×1x 限速100M-1B
-      - 🇺🇸 试用 4-美国 HY ×1x 限速100M-1B
-      - 🇺🇸 试用 4-美国 HY ×1x 限速100M-1A
-      - 🇳🇿 新西兰 3
       - 🇷🇺 FREEFQ-俄罗斯 1
-      - 🇭🇰 HK-VIP-2
+      - 🇪🇪 爱沙尼亚
+      - 🇺🇦 乌克兰
+      - 🇨🇳 FREEFQ-广东省江门市移动 12
   - name: 🎥 NETFLIX
     type: select
     proxies:
       - 🔰 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - 🇺🇸 美国洛杉矶 SHADOWSOCKS
-      - 🇮🇳 FREEFQ-印度 10
       - 🇨🇳 FREEFQ-广东省江门市移动 11
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE节点 14
+      - 🇷🇺 俄罗斯 3
       - 🇩🇪 DE-FREE
-      - 🇭🇰 试用 2-香港 HY ×1x 限速100M-1A
-      - 🇸🇬 试用 8-新加坡 HY ×1x 限速100M-1B
-      - 🇬🇧 英国 伦敦南岸大学
-      - 🇭🇰 试用 1-香港 HY ×1x 限速100M-1A
-      - 🇹🇼 TW-VIP-2
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 4
-      - 🇸🇬 试用 6-新加坡 HY ×1x 限速100M-1A
-      - 🇮🇷 伊朗
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 6
-      - 🇪🇪 爱沙尼亚
-      - 🇯🇵 JP-VIP
-      - EUR-FREE
-      - 🇺🇸 试用 3-美国 HY ×1x 限速100M-1A
-      - 🇺🇸 美国 XEROX 2
       - 🇺🇸 USA-VIP-8
+      - 🇺🇸 美国 LASALLE大学
+      - 🇯🇵 JP-VIP
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 4
+      - 🇺🇸 美国 华盛顿COGENT通信公司
+      - 🇸🇬 SG-FREE
       - 🇺🇸 FREEFQ-美国FASTLY全球ANYCAST节点 13
-      - 联系 V DYVORN Q 2305514358
-      - 🇵🇱 FREEFQ-波兰 5
+      - 🇳🇿 新西兰
+      - 🇨🇳 FREEFQ-广东省江门市移动 8
+      - 🇺🇸 美国洛杉矶 SHADOWSOCKS
+      - 🇮🇳 FREEFQ-印度 2
+      - 🇮🇳 FREEFQ-印度 3
+      - 🇯🇵 日本
+      - 🇭🇰 HK-VIP
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 9
+      - 🇺🇸 美国 华盛顿COGENT通信公司 2
+      - 🇸🇪 瑞典-斯德哥尔摩
+      - 🇯🇵 JP-FREE
+      - 🇨🇳 FREEFQ-广东省移动 7
+      - 🇷🇺 俄罗斯
+      - 🇺🇸 美国洛杉矶 TROJAN TLS
+      - 🇺🇸 USA-VIP-2
+      - 🇹🇼 TW-VIP-2
+      - 🇳🇱 荷兰-阿姆斯特丹
+      - 🇳🇿 新西兰 2
+      - EUR-FREE
+      - 🇮🇳 FREEFQ-印度 10
+      - 🇲🇾 MYS
       - 🇮🇱 以色列-特拉维夫
+      - 🇺🇸 美国洛杉矶 ANYTLS
+      - 🇮🇷 伊朗
+      - 🇭🇰 HK-VIP-2
+      - 联系 V DYVORN Q 2305514358
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 6
       - 🇿🇦 南非-IP原生
       - 🇹🇼 TW-VIP-3
-      - 🇸🇬 SG-FREE
+      - 🇵🇱 FREEFQ-波兰 5
       - 🇸🇬 新加坡-西区
-      - 🇭🇰 HK-VIP
-      - 🇯🇵 JP-FREE
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE节点 14
-      - 🇮🇳 FREEFQ-印度 2
-      - 🇺🇸 试用 3-美国 HY ×1x 限速100M-1B
-      - 🇸🇬 试用 7-新加坡 HY ×1x 限速100M-1A
-      - 🇸🇬 试用 8-新加坡 HY ×1x 限速100M-1A
-      - 🇮🇳 FREEFQ-印度 3
-      - 🇨🇳 FREEFQ-广东省江门市移动 8
-      - 🇬🇧 英国 伦敦南岸大学 2
-      - 🇨🇳 FREEFQ-广东省江门市移动 12
-      - 🇳🇿 新西兰 2
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 9
-      - 🇺🇸 美国洛杉矶 ANYTLS
-      - 🇲🇾 MYS
-      - 🇺🇸 美国洛杉矶 TROJAN TLS
-      - 🇨🇳 FREEFQ-广东省移动 7
-      - 🇸🇬 试用 6-新加坡 HY ×1x 限速100M-1B
-      - 🇳🇱 荷兰-阿姆斯特丹
-      - 🇺🇸 美国 XEROX
-      - 🇭🇰 试用 2-香港 HY ×1x 限速100M-1B
-      - 🇸🇪 瑞典-斯德哥尔摩
-      - 🇸🇬 试用 7-新加坡 HY ×1x 限速100M-1B
-      - 🇳🇿 新西兰
-      - 🇺🇸 USA-VIP-2
-      - 🇭🇰 试用 1-香港 HY ×1x 限速100M-1B
-      - 🇺🇸 试用 4-美国 HY ×1x 限速100M-1B
-      - 🇺🇸 试用 4-美国 HY ×1x 限速100M-1A
-      - 🇳🇿 新西兰 3
       - 🇷🇺 FREEFQ-俄罗斯 1
-      - 🇭🇰 HK-VIP-2
+      - 🇪🇪 爱沙尼亚
+      - 🇺🇦 乌克兰
+      - 🇨🇳 FREEFQ-广东省江门市移动 12
   - name: ⛔️ 广告拦截
     type: select
     proxies:
@@ -272,263 +224,211 @@ proxy-groups:
       - 🔰 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - 🇺🇸 美国洛杉矶 SHADOWSOCKS
-      - 🇮🇳 FREEFQ-印度 10
       - 🇨🇳 FREEFQ-广东省江门市移动 11
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE节点 14
+      - 🇷🇺 俄罗斯 3
       - 🇩🇪 DE-FREE
-      - 🇭🇰 试用 2-香港 HY ×1x 限速100M-1A
-      - 🇸🇬 试用 8-新加坡 HY ×1x 限速100M-1B
-      - 🇬🇧 英国 伦敦南岸大学
-      - 🇭🇰 试用 1-香港 HY ×1x 限速100M-1A
-      - 🇹🇼 TW-VIP-2
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 4
-      - 🇸🇬 试用 6-新加坡 HY ×1x 限速100M-1A
-      - 🇮🇷 伊朗
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 6
-      - 🇪🇪 爱沙尼亚
-      - 🇯🇵 JP-VIP
-      - EUR-FREE
-      - 🇺🇸 试用 3-美国 HY ×1x 限速100M-1A
-      - 🇺🇸 美国 XEROX 2
       - 🇺🇸 USA-VIP-8
+      - 🇺🇸 美国 LASALLE大学
+      - 🇯🇵 JP-VIP
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 4
+      - 🇺🇸 美国 华盛顿COGENT通信公司
+      - 🇸🇬 SG-FREE
       - 🇺🇸 FREEFQ-美国FASTLY全球ANYCAST节点 13
-      - 联系 V DYVORN Q 2305514358
-      - 🇵🇱 FREEFQ-波兰 5
+      - 🇳🇿 新西兰
+      - 🇨🇳 FREEFQ-广东省江门市移动 8
+      - 🇺🇸 美国洛杉矶 SHADOWSOCKS
+      - 🇮🇳 FREEFQ-印度 2
+      - 🇮🇳 FREEFQ-印度 3
+      - 🇯🇵 日本
+      - 🇭🇰 HK-VIP
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 9
+      - 🇺🇸 美国 华盛顿COGENT通信公司 2
+      - 🇸🇪 瑞典-斯德哥尔摩
+      - 🇯🇵 JP-FREE
+      - 🇨🇳 FREEFQ-广东省移动 7
+      - 🇷🇺 俄罗斯
+      - 🇺🇸 美国洛杉矶 TROJAN TLS
+      - 🇺🇸 USA-VIP-2
+      - 🇹🇼 TW-VIP-2
+      - 🇳🇱 荷兰-阿姆斯特丹
+      - 🇳🇿 新西兰 2
+      - EUR-FREE
+      - 🇮🇳 FREEFQ-印度 10
+      - 🇲🇾 MYS
       - 🇮🇱 以色列-特拉维夫
+      - 🇺🇸 美国洛杉矶 ANYTLS
+      - 🇮🇷 伊朗
+      - 🇭🇰 HK-VIP-2
+      - 联系 V DYVORN Q 2305514358
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 6
       - 🇿🇦 南非-IP原生
       - 🇹🇼 TW-VIP-3
-      - 🇸🇬 SG-FREE
+      - 🇵🇱 FREEFQ-波兰 5
       - 🇸🇬 新加坡-西区
-      - 🇭🇰 HK-VIP
-      - 🇯🇵 JP-FREE
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE节点 14
-      - 🇮🇳 FREEFQ-印度 2
-      - 🇺🇸 试用 3-美国 HY ×1x 限速100M-1B
-      - 🇸🇬 试用 7-新加坡 HY ×1x 限速100M-1A
-      - 🇸🇬 试用 8-新加坡 HY ×1x 限速100M-1A
-      - 🇮🇳 FREEFQ-印度 3
-      - 🇨🇳 FREEFQ-广东省江门市移动 8
-      - 🇬🇧 英国 伦敦南岸大学 2
-      - 🇨🇳 FREEFQ-广东省江门市移动 12
-      - 🇳🇿 新西兰 2
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 9
-      - 🇺🇸 美国洛杉矶 ANYTLS
-      - 🇲🇾 MYS
-      - 🇺🇸 美国洛杉矶 TROJAN TLS
-      - 🇨🇳 FREEFQ-广东省移动 7
-      - 🇸🇬 试用 6-新加坡 HY ×1x 限速100M-1B
-      - 🇳🇱 荷兰-阿姆斯特丹
-      - 🇺🇸 美国 XEROX
-      - 🇭🇰 试用 2-香港 HY ×1x 限速100M-1B
-      - 🇸🇪 瑞典-斯德哥尔摩
-      - 🇸🇬 试用 7-新加坡 HY ×1x 限速100M-1B
-      - 🇳🇿 新西兰
-      - 🇺🇸 USA-VIP-2
-      - 🇭🇰 试用 1-香港 HY ×1x 限速100M-1B
-      - 🇺🇸 试用 4-美国 HY ×1x 限速100M-1B
-      - 🇺🇸 试用 4-美国 HY ×1x 限速100M-1A
-      - 🇳🇿 新西兰 3
       - 🇷🇺 FREEFQ-俄罗斯 1
-      - 🇭🇰 HK-VIP-2
+      - 🇪🇪 爱沙尼亚
+      - 🇺🇦 乌克兰
+      - 🇨🇳 FREEFQ-广东省江门市移动 12
   - name: 🌏 国内媒体
     type: select
     proxies:
       - 🎯 全球直连
-      - 🇭🇰 试用 2-香港 HY ×1x 限速100M-1A
-      - 🇭🇰 试用 1-香港 HY ×1x 限速100M-1A
-      - 🇭🇰 试用 2-香港 HY ×1x 限速100M-1B
-      - 🇭🇰 试用 1-香港 HY ×1x 限速100M-1B
       - 🔰 节点选择
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🔰 节点选择
-      - 🇺🇸 美国洛杉矶 SHADOWSOCKS
-      - 🇮🇳 FREEFQ-印度 10
       - 🇨🇳 FREEFQ-广东省江门市移动 11
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE节点 14
+      - 🇷🇺 俄罗斯 3
       - 🇩🇪 DE-FREE
-      - 🇭🇰 试用 2-香港 HY ×1x 限速100M-1A
-      - 🇸🇬 试用 8-新加坡 HY ×1x 限速100M-1B
-      - 🇬🇧 英国 伦敦南岸大学
-      - 🇭🇰 试用 1-香港 HY ×1x 限速100M-1A
-      - 🇹🇼 TW-VIP-2
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 4
-      - 🇸🇬 试用 6-新加坡 HY ×1x 限速100M-1A
-      - 🇮🇷 伊朗
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 6
-      - 🇪🇪 爱沙尼亚
-      - 🇯🇵 JP-VIP
-      - EUR-FREE
-      - 🇺🇸 试用 3-美国 HY ×1x 限速100M-1A
-      - 🇺🇸 美国 XEROX 2
       - 🇺🇸 USA-VIP-8
+      - 🇺🇸 美国 LASALLE大学
+      - 🇯🇵 JP-VIP
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 4
+      - 🇺🇸 美国 华盛顿COGENT通信公司
+      - 🇸🇬 SG-FREE
       - 🇺🇸 FREEFQ-美国FASTLY全球ANYCAST节点 13
-      - 联系 V DYVORN Q 2305514358
-      - 🇵🇱 FREEFQ-波兰 5
+      - 🇳🇿 新西兰
+      - 🇨🇳 FREEFQ-广东省江门市移动 8
+      - 🇺🇸 美国洛杉矶 SHADOWSOCKS
+      - 🇮🇳 FREEFQ-印度 2
+      - 🇮🇳 FREEFQ-印度 3
+      - 🇯🇵 日本
+      - 🇭🇰 HK-VIP
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 9
+      - 🇺🇸 美国 华盛顿COGENT通信公司 2
+      - 🇸🇪 瑞典-斯德哥尔摩
+      - 🇯🇵 JP-FREE
+      - 🇨🇳 FREEFQ-广东省移动 7
+      - 🇷🇺 俄罗斯
+      - 🇺🇸 美国洛杉矶 TROJAN TLS
+      - 🇺🇸 USA-VIP-2
+      - 🇹🇼 TW-VIP-2
+      - 🇳🇱 荷兰-阿姆斯特丹
+      - 🇳🇿 新西兰 2
+      - EUR-FREE
+      - 🇮🇳 FREEFQ-印度 10
+      - 🇲🇾 MYS
       - 🇮🇱 以色列-特拉维夫
+      - 🇺🇸 美国洛杉矶 ANYTLS
+      - 🇮🇷 伊朗
+      - 🇭🇰 HK-VIP-2
+      - 联系 V DYVORN Q 2305514358
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 6
       - 🇿🇦 南非-IP原生
       - 🇹🇼 TW-VIP-3
-      - 🇸🇬 SG-FREE
+      - 🇵🇱 FREEFQ-波兰 5
       - 🇸🇬 新加坡-西区
-      - 🇭🇰 HK-VIP
-      - 🇯🇵 JP-FREE
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE节点 14
-      - 🇮🇳 FREEFQ-印度 2
-      - 🇺🇸 试用 3-美国 HY ×1x 限速100M-1B
-      - 🇸🇬 试用 7-新加坡 HY ×1x 限速100M-1A
-      - 🇸🇬 试用 8-新加坡 HY ×1x 限速100M-1A
-      - 🇮🇳 FREEFQ-印度 3
-      - 🇨🇳 FREEFQ-广东省江门市移动 8
-      - 🇬🇧 英国 伦敦南岸大学 2
-      - 🇨🇳 FREEFQ-广东省江门市移动 12
-      - 🇳🇿 新西兰 2
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 9
-      - 🇺🇸 美国洛杉矶 ANYTLS
-      - 🇲🇾 MYS
-      - 🇺🇸 美国洛杉矶 TROJAN TLS
-      - 🇨🇳 FREEFQ-广东省移动 7
-      - 🇸🇬 试用 6-新加坡 HY ×1x 限速100M-1B
-      - 🇳🇱 荷兰-阿姆斯特丹
-      - 🇺🇸 美国 XEROX
-      - 🇭🇰 试用 2-香港 HY ×1x 限速100M-1B
-      - 🇸🇪 瑞典-斯德哥尔摩
-      - 🇸🇬 试用 7-新加坡 HY ×1x 限速100M-1B
-      - 🇳🇿 新西兰
-      - 🇺🇸 USA-VIP-2
-      - 🇭🇰 试用 1-香港 HY ×1x 限速100M-1B
-      - 🇺🇸 试用 4-美国 HY ×1x 限速100M-1B
-      - 🇺🇸 试用 4-美国 HY ×1x 限速100M-1A
-      - 🇳🇿 新西兰 3
       - 🇷🇺 FREEFQ-俄罗斯 1
-      - 🇭🇰 HK-VIP-2
+      - 🇪🇪 爱沙尼亚
+      - 🇺🇦 乌克兰
+      - 🇨🇳 FREEFQ-广东省江门市移动 12
   - name: 📲 电报信息
     type: select
     proxies:
       - 🔰 节点选择
       - 🎯 全球直连
-      - 🇺🇸 美国洛杉矶 SHADOWSOCKS
-      - 🇮🇳 FREEFQ-印度 10
       - 🇨🇳 FREEFQ-广东省江门市移动 11
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE节点 14
+      - 🇷🇺 俄罗斯 3
       - 🇩🇪 DE-FREE
-      - 🇭🇰 试用 2-香港 HY ×1x 限速100M-1A
-      - 🇸🇬 试用 8-新加坡 HY ×1x 限速100M-1B
-      - 🇬🇧 英国 伦敦南岸大学
-      - 🇭🇰 试用 1-香港 HY ×1x 限速100M-1A
-      - 🇹🇼 TW-VIP-2
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 4
-      - 🇸🇬 试用 6-新加坡 HY ×1x 限速100M-1A
-      - 🇮🇷 伊朗
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 6
-      - 🇪🇪 爱沙尼亚
-      - 🇯🇵 JP-VIP
-      - EUR-FREE
-      - 🇺🇸 试用 3-美国 HY ×1x 限速100M-1A
-      - 🇺🇸 美国 XEROX 2
       - 🇺🇸 USA-VIP-8
+      - 🇺🇸 美国 LASALLE大学
+      - 🇯🇵 JP-VIP
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 4
+      - 🇺🇸 美国 华盛顿COGENT通信公司
+      - 🇸🇬 SG-FREE
       - 🇺🇸 FREEFQ-美国FASTLY全球ANYCAST节点 13
-      - 联系 V DYVORN Q 2305514358
-      - 🇵🇱 FREEFQ-波兰 5
+      - 🇳🇿 新西兰
+      - 🇨🇳 FREEFQ-广东省江门市移动 8
+      - 🇺🇸 美国洛杉矶 SHADOWSOCKS
+      - 🇮🇳 FREEFQ-印度 2
+      - 🇮🇳 FREEFQ-印度 3
+      - 🇯🇵 日本
+      - 🇭🇰 HK-VIP
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 9
+      - 🇺🇸 美国 华盛顿COGENT通信公司 2
+      - 🇸🇪 瑞典-斯德哥尔摩
+      - 🇯🇵 JP-FREE
+      - 🇨🇳 FREEFQ-广东省移动 7
+      - 🇷🇺 俄罗斯
+      - 🇺🇸 美国洛杉矶 TROJAN TLS
+      - 🇺🇸 USA-VIP-2
+      - 🇹🇼 TW-VIP-2
+      - 🇳🇱 荷兰-阿姆斯特丹
+      - 🇳🇿 新西兰 2
+      - EUR-FREE
+      - 🇮🇳 FREEFQ-印度 10
+      - 🇲🇾 MYS
       - 🇮🇱 以色列-特拉维夫
+      - 🇺🇸 美国洛杉矶 ANYTLS
+      - 🇮🇷 伊朗
+      - 🇭🇰 HK-VIP-2
+      - 联系 V DYVORN Q 2305514358
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 6
       - 🇿🇦 南非-IP原生
       - 🇹🇼 TW-VIP-3
-      - 🇸🇬 SG-FREE
+      - 🇵🇱 FREEFQ-波兰 5
       - 🇸🇬 新加坡-西区
-      - 🇭🇰 HK-VIP
-      - 🇯🇵 JP-FREE
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE节点 14
-      - 🇮🇳 FREEFQ-印度 2
-      - 🇺🇸 试用 3-美国 HY ×1x 限速100M-1B
-      - 🇸🇬 试用 7-新加坡 HY ×1x 限速100M-1A
-      - 🇸🇬 试用 8-新加坡 HY ×1x 限速100M-1A
-      - 🇮🇳 FREEFQ-印度 3
-      - 🇨🇳 FREEFQ-广东省江门市移动 8
-      - 🇬🇧 英国 伦敦南岸大学 2
-      - 🇨🇳 FREEFQ-广东省江门市移动 12
-      - 🇳🇿 新西兰 2
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 9
-      - 🇺🇸 美国洛杉矶 ANYTLS
-      - 🇲🇾 MYS
-      - 🇺🇸 美国洛杉矶 TROJAN TLS
-      - 🇨🇳 FREEFQ-广东省移动 7
-      - 🇸🇬 试用 6-新加坡 HY ×1x 限速100M-1B
-      - 🇳🇱 荷兰-阿姆斯特丹
-      - 🇺🇸 美国 XEROX
-      - 🇭🇰 试用 2-香港 HY ×1x 限速100M-1B
-      - 🇸🇪 瑞典-斯德哥尔摩
-      - 🇸🇬 试用 7-新加坡 HY ×1x 限速100M-1B
-      - 🇳🇿 新西兰
-      - 🇺🇸 USA-VIP-2
-      - 🇭🇰 试用 1-香港 HY ×1x 限速100M-1B
-      - 🇺🇸 试用 4-美国 HY ×1x 限速100M-1B
-      - 🇺🇸 试用 4-美国 HY ×1x 限速100M-1A
-      - 🇳🇿 新西兰 3
       - 🇷🇺 FREEFQ-俄罗斯 1
-      - 🇭🇰 HK-VIP-2
+      - 🇪🇪 爱沙尼亚
+      - 🇺🇦 乌克兰
+      - 🇨🇳 FREEFQ-广东省江门市移动 12
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🔰 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - 🇺🇸 美国洛杉矶 SHADOWSOCKS
-      - 🇮🇳 FREEFQ-印度 10
       - 🇨🇳 FREEFQ-广东省江门市移动 11
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE节点 14
+      - 🇷🇺 俄罗斯 3
       - 🇩🇪 DE-FREE
-      - 🇭🇰 试用 2-香港 HY ×1x 限速100M-1A
-      - 🇸🇬 试用 8-新加坡 HY ×1x 限速100M-1B
-      - 🇬🇧 英国 伦敦南岸大学
-      - 🇭🇰 试用 1-香港 HY ×1x 限速100M-1A
-      - 🇹🇼 TW-VIP-2
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 4
-      - 🇸🇬 试用 6-新加坡 HY ×1x 限速100M-1A
-      - 🇮🇷 伊朗
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 6
-      - 🇪🇪 爱沙尼亚
-      - 🇯🇵 JP-VIP
-      - EUR-FREE
-      - 🇺🇸 试用 3-美国 HY ×1x 限速100M-1A
-      - 🇺🇸 美国 XEROX 2
       - 🇺🇸 USA-VIP-8
+      - 🇺🇸 美国 LASALLE大学
+      - 🇯🇵 JP-VIP
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 4
+      - 🇺🇸 美国 华盛顿COGENT通信公司
+      - 🇸🇬 SG-FREE
       - 🇺🇸 FREEFQ-美国FASTLY全球ANYCAST节点 13
-      - 联系 V DYVORN Q 2305514358
-      - 🇵🇱 FREEFQ-波兰 5
+      - 🇳🇿 新西兰
+      - 🇨🇳 FREEFQ-广东省江门市移动 8
+      - 🇺🇸 美国洛杉矶 SHADOWSOCKS
+      - 🇮🇳 FREEFQ-印度 2
+      - 🇮🇳 FREEFQ-印度 3
+      - 🇯🇵 日本
+      - 🇭🇰 HK-VIP
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 9
+      - 🇺🇸 美国 华盛顿COGENT通信公司 2
+      - 🇸🇪 瑞典-斯德哥尔摩
+      - 🇯🇵 JP-FREE
+      - 🇨🇳 FREEFQ-广东省移动 7
+      - 🇷🇺 俄罗斯
+      - 🇺🇸 美国洛杉矶 TROJAN TLS
+      - 🇺🇸 USA-VIP-2
+      - 🇹🇼 TW-VIP-2
+      - 🇳🇱 荷兰-阿姆斯特丹
+      - 🇳🇿 新西兰 2
+      - EUR-FREE
+      - 🇮🇳 FREEFQ-印度 10
+      - 🇲🇾 MYS
       - 🇮🇱 以色列-特拉维夫
+      - 🇺🇸 美国洛杉矶 ANYTLS
+      - 🇮🇷 伊朗
+      - 🇭🇰 HK-VIP-2
+      - 联系 V DYVORN Q 2305514358
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 6
       - 🇿🇦 南非-IP原生
       - 🇹🇼 TW-VIP-3
-      - 🇸🇬 SG-FREE
+      - 🇵🇱 FREEFQ-波兰 5
       - 🇸🇬 新加坡-西区
-      - 🇭🇰 HK-VIP
-      - 🇯🇵 JP-FREE
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE节点 14
-      - 🇮🇳 FREEFQ-印度 2
-      - 🇺🇸 试用 3-美国 HY ×1x 限速100M-1B
-      - 🇸🇬 试用 7-新加坡 HY ×1x 限速100M-1A
-      - 🇸🇬 试用 8-新加坡 HY ×1x 限速100M-1A
-      - 🇮🇳 FREEFQ-印度 3
-      - 🇨🇳 FREEFQ-广东省江门市移动 8
-      - 🇬🇧 英国 伦敦南岸大学 2
-      - 🇨🇳 FREEFQ-广东省江门市移动 12
-      - 🇳🇿 新西兰 2
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 9
-      - 🇺🇸 美国洛杉矶 ANYTLS
-      - 🇲🇾 MYS
-      - 🇺🇸 美国洛杉矶 TROJAN TLS
-      - 🇨🇳 FREEFQ-广东省移动 7
-      - 🇸🇬 试用 6-新加坡 HY ×1x 限速100M-1B
-      - 🇳🇱 荷兰-阿姆斯特丹
-      - 🇺🇸 美国 XEROX
-      - 🇭🇰 试用 2-香港 HY ×1x 限速100M-1B
-      - 🇸🇪 瑞典-斯德哥尔摩
-      - 🇸🇬 试用 7-新加坡 HY ×1x 限速100M-1B
-      - 🇳🇿 新西兰
-      - 🇺🇸 USA-VIP-2
-      - 🇭🇰 试用 1-香港 HY ×1x 限速100M-1B
-      - 🇺🇸 试用 4-美国 HY ×1x 限速100M-1B
-      - 🇺🇸 试用 4-美国 HY ×1x 限速100M-1A
-      - 🇳🇿 新西兰 3
       - 🇷🇺 FREEFQ-俄罗斯 1
-      - 🇭🇰 HK-VIP-2
+      - 🇪🇪 爱沙尼亚
+      - 🇺🇦 乌克兰
+      - 🇨🇳 FREEFQ-广东省江门市移动 12
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -544,64 +444,52 @@ proxy-groups:
       - 🔰 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - 🇺🇸 美国洛杉矶 SHADOWSOCKS
-      - 🇮🇳 FREEFQ-印度 10
       - 🇨🇳 FREEFQ-广东省江门市移动 11
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE节点 14
+      - 🇷🇺 俄罗斯 3
       - 🇩🇪 DE-FREE
-      - 🇭🇰 试用 2-香港 HY ×1x 限速100M-1A
-      - 🇸🇬 试用 8-新加坡 HY ×1x 限速100M-1B
-      - 🇬🇧 英国 伦敦南岸大学
-      - 🇭🇰 试用 1-香港 HY ×1x 限速100M-1A
-      - 🇹🇼 TW-VIP-2
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 4
-      - 🇸🇬 试用 6-新加坡 HY ×1x 限速100M-1A
-      - 🇮🇷 伊朗
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 6
-      - 🇪🇪 爱沙尼亚
-      - 🇯🇵 JP-VIP
-      - EUR-FREE
-      - 🇺🇸 试用 3-美国 HY ×1x 限速100M-1A
-      - 🇺🇸 美国 XEROX 2
       - 🇺🇸 USA-VIP-8
+      - 🇺🇸 美国 LASALLE大学
+      - 🇯🇵 JP-VIP
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 4
+      - 🇺🇸 美国 华盛顿COGENT通信公司
+      - 🇸🇬 SG-FREE
       - 🇺🇸 FREEFQ-美国FASTLY全球ANYCAST节点 13
-      - 联系 V DYVORN Q 2305514358
-      - 🇵🇱 FREEFQ-波兰 5
+      - 🇳🇿 新西兰
+      - 🇨🇳 FREEFQ-广东省江门市移动 8
+      - 🇺🇸 美国洛杉矶 SHADOWSOCKS
+      - 🇮🇳 FREEFQ-印度 2
+      - 🇮🇳 FREEFQ-印度 3
+      - 🇯🇵 日本
+      - 🇭🇰 HK-VIP
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 9
+      - 🇺🇸 美国 华盛顿COGENT通信公司 2
+      - 🇸🇪 瑞典-斯德哥尔摩
+      - 🇯🇵 JP-FREE
+      - 🇨🇳 FREEFQ-广东省移动 7
+      - 🇷🇺 俄罗斯
+      - 🇺🇸 美国洛杉矶 TROJAN TLS
+      - 🇺🇸 USA-VIP-2
+      - 🇹🇼 TW-VIP-2
+      - 🇳🇱 荷兰-阿姆斯特丹
+      - 🇳🇿 新西兰 2
+      - EUR-FREE
+      - 🇮🇳 FREEFQ-印度 10
+      - 🇲🇾 MYS
       - 🇮🇱 以色列-特拉维夫
+      - 🇺🇸 美国洛杉矶 ANYTLS
+      - 🇮🇷 伊朗
+      - 🇭🇰 HK-VIP-2
+      - 联系 V DYVORN Q 2305514358
+      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 6
       - 🇿🇦 南非-IP原生
       - 🇹🇼 TW-VIP-3
-      - 🇸🇬 SG-FREE
+      - 🇵🇱 FREEFQ-波兰 5
       - 🇸🇬 新加坡-西区
-      - 🇭🇰 HK-VIP
-      - 🇯🇵 JP-FREE
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE节点 14
-      - 🇮🇳 FREEFQ-印度 2
-      - 🇺🇸 试用 3-美国 HY ×1x 限速100M-1B
-      - 🇸🇬 试用 7-新加坡 HY ×1x 限速100M-1A
-      - 🇸🇬 试用 8-新加坡 HY ×1x 限速100M-1A
-      - 🇮🇳 FREEFQ-印度 3
-      - 🇨🇳 FREEFQ-广东省江门市移动 8
-      - 🇬🇧 英国 伦敦南岸大学 2
-      - 🇨🇳 FREEFQ-广东省江门市移动 12
-      - 🇳🇿 新西兰 2
-      - 🇺🇸 FREEFQ-美国CLOUDFLARE公司CDN节点 9
-      - 🇺🇸 美国洛杉矶 ANYTLS
-      - 🇲🇾 MYS
-      - 🇺🇸 美国洛杉矶 TROJAN TLS
-      - 🇨🇳 FREEFQ-广东省移动 7
-      - 🇸🇬 试用 6-新加坡 HY ×1x 限速100M-1B
-      - 🇳🇱 荷兰-阿姆斯特丹
-      - 🇺🇸 美国 XEROX
-      - 🇭🇰 试用 2-香港 HY ×1x 限速100M-1B
-      - 🇸🇪 瑞典-斯德哥尔摩
-      - 🇸🇬 试用 7-新加坡 HY ×1x 限速100M-1B
-      - 🇳🇿 新西兰
-      - 🇺🇸 USA-VIP-2
-      - 🇭🇰 试用 1-香港 HY ×1x 限速100M-1B
-      - 🇺🇸 试用 4-美国 HY ×1x 限速100M-1B
-      - 🇺🇸 试用 4-美国 HY ×1x 限速100M-1A
-      - 🇳🇿 新西兰 3
       - 🇷🇺 FREEFQ-俄罗斯 1
-      - 🇭🇰 HK-VIP-2
+      - 🇪🇪 爱沙尼亚
+      - 🇺🇦 乌克兰
+      - 🇨🇳 FREEFQ-广东省江门市移动 12
 rules:
   - DOMAIN-SUFFIX,local,🎯 全球直连
   - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
